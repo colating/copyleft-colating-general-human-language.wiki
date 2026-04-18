@@ -1,1 +1,1 @@
-copyleft-colating-general-human-language
+wiki : copyleft-colating-general-human-language
