@@ -1,0 +1,1 @@
+[copyleft-colating-general-human-language](https://github.com/colating/copyleft-colating-general-human-language)
